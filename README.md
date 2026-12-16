@@ -16,3 +16,8 @@ Browser-only tool that reads low-strain PIT reports, computes the engineering va
 ## تنبيه / Disclaimer
 أبعاد الشق وقطر الفجوة واتجاه التخصر لا يحددها فحص PIT؛ القيم الموسومة بـ † افتراضية للعرض فقط. الأداة للتوضيح ولا تغني عن مراجعة المهندس المسؤول.
 Values flagged † are defaults for visualisation only. Not a substitute for engineering review.
+
+## قراءة ملفات PDF الصورية (OCR) / Image-only PDFs
+- الملفات النصية تُقرأ مباشرة. الملفات الصورية (مثل PDF مُلتقط كصور) تُقرأ تلقائياً بالتعرف الضوئي OCR (Tesseract.js)، وتتطلب اتصالاً بالإنترنت ونحو دقيقة.
+- لتسريع OCR وضمان عمله دون اعتماد على خادم خارجي: أنشئ في المستودع مجلداً اسمه `tessdata` وارفع فيه الملفين `ara.traineddata.gz` و`eng.traineddata.gz`.
+- يمكن أيضاً استيراد ملف JSON المُصدَّر من الأداة نفسها لاستعادة البيانات كاملة دون OCR.
